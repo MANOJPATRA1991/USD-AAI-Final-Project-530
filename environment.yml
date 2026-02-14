@@ -1,0 +1,13 @@
+# Conda environment for Smart Building Occupancy Detection
+# Usage: conda env create -f environment.yml
+#        conda activate usd-aai
+
+name: usd-aai
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+    - -r requirements.txt
